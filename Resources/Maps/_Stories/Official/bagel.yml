@@ -8326,10 +8326,6 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: -20.5,3.5
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: AltarSpawner
   entities:
   - uid: 608
@@ -105845,10 +105841,6 @@ entities:
       pos: -19.5,5.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: GasVentScrubber
   entities:
   - uid: 15294
@@ -107208,10 +107200,6 @@ entities:
       pos: -19.5,3.5
     - type: AtmosPipeColor
       color: '#990000FF'
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: GasVolumePump
   entities:
   - uid: 15468

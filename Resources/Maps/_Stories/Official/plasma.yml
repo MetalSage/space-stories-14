@@ -8285,10 +8285,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -42.5,-69.5
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: AlertsComputerCircuitboard
   entities:
   - uid: 679
@@ -87182,10 +87178,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -42.5,-65.5
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: FirelockEdge
   entities:
   - uid: 13258
@@ -123327,10 +123319,6 @@ entities:
       pos: -43.5,-67.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: GasVentPumpFreezer
   entities:
   - uid: 18083
@@ -124773,10 +124761,6 @@ entities:
       pos: -42.5,-67.5
     - type: AtmosPipeColor
       color: '#990000FF'
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: GasVentScrubberFreezer
   entities:
   - uid: 18268

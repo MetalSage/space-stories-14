@@ -6402,8 +6402,7 @@ entities:
     - type: LinkedDeviceNetwork
       deviceLists:
       - 18984
-      configurators:
-      - invalid
+      configurators: []
 - proto: AirSensorFreezer
   entities:
   - uid: 504
@@ -82353,8 +82352,7 @@ entities:
     - type: LinkedDeviceNetwork
       deviceLists:
       - 18984
-      configurators:
-      - invalid
+      configurators: []
 - proto: GasVentPumpFreezer
   entities:
   - uid: 12015
@@ -83260,8 +83258,7 @@ entities:
     - type: LinkedDeviceNetwork
       deviceLists:
       - 18984
-      configurators:
-      - invalid
+      configurators: []
 - proto: GasVentScrubberFreezer
   entities:
   - uid: 12127

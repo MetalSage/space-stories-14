@@ -8188,10 +8188,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -10.5,-21.5
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: AltarConvertRed
   entities:
   - uid: 676
@@ -70314,10 +70310,6 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: -6.5,-21.5
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: FirelockEdge
   entities:
   - uid: 10716
@@ -96995,10 +96987,6 @@ entities:
       pos: -8.5,-20.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: GasVentScrubber
   entities:
   - uid: 14278
@@ -98425,10 +98413,6 @@ entities:
       pos: -8.5,-22.5
     - type: AtmosPipeColor
       color: '#990000FF'
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: GasVolumePump
   entities:
   - uid: 14461

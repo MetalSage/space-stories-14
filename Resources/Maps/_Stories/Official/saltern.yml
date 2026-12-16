@@ -3594,8 +3594,7 @@ entities:
     - type: LinkedDeviceNetwork
       deviceLists:
       - 11515
-      configurators:
-      - invalid
+      configurators: []
   - uid: 11661
     components:
     - type: Transform
@@ -3605,8 +3604,7 @@ entities:
     - type: LinkedDeviceNetwork
       deviceLists:
       - 11627
-      configurators:
-      - invalid
+      configurators: []
 - proto: AltarDruid
   entities:
   - uid: 266
@@ -34727,8 +34725,7 @@ entities:
     - type: LinkedDeviceNetwork
       deviceLists:
       - 11515
-      configurators:
-      - invalid
+      configurators: []
   - uid: 11662
     components:
     - type: Transform
@@ -34737,8 +34734,7 @@ entities:
     - type: LinkedDeviceNetwork
       deviceLists:
       - 11627
-      configurators:
-      - invalid
+      configurators: []
 - proto: FirelockEdge
   entities:
   - uid: 5367
@@ -46223,8 +46219,7 @@ entities:
     - type: LinkedDeviceNetwork
       deviceLists:
       - 11515
-      configurators:
-      - invalid
+      configurators: []
   - uid: 11659
     components:
     - type: Transform
@@ -46236,8 +46231,7 @@ entities:
     - type: LinkedDeviceNetwork
       deviceLists:
       - 11627
-      configurators:
-      - invalid
+      configurators: []
 - proto: GasVentScrubber
   entities:
   - uid: 6909
@@ -46854,8 +46848,7 @@ entities:
     - type: LinkedDeviceNetwork
       deviceLists:
       - 11627
-      configurators:
-      - invalid
+      configurators: []
 - proto: GasVentScrubberAlt2
   entities:
   - uid: 11514
@@ -46869,8 +46862,7 @@ entities:
     - type: LinkedDeviceNetwork
       deviceLists:
       - 11515
-      configurators:
-      - invalid
+      configurators: []
 - proto: GasVolumePump
   entities:
   - uid: 1542

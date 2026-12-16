@@ -7148,10 +7148,6 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: -6.5,-38.5
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: AirSensorFreezer
   entities:
   - uid: 598
@@ -87349,10 +87345,6 @@ entities:
       pos: -5.5,-39.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: GasVentPumpFreezer
   entities:
   - uid: 11716
@@ -88347,10 +88339,6 @@ entities:
       pos: -5.5,-37.5
     - type: AtmosPipeColor
       color: '#990000FF'
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: GasVentScrubberFreezer
   entities:
   - uid: 11842
@@ -112898,8 +112886,6 @@ entities:
       pos: -3.4924521,-46.536552
     - type: ItemToggle
       activated: True
-    - type: ItemToggleActiveSound
-      playingStream: invalid
     - type: PointLight
       enabled: True
     - type: MeleeWeapon
