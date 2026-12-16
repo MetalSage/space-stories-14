@@ -111,6 +111,14 @@ public sealed partial class PowerGridCheckRule : StationEventSystem<PowerGridChe
     {
         base.Ended(rule, ref args);
 
+        // Stories-PowerGridCheckCleanup-Start
+        if (TerminatingOrDeleted(rule))
+        {
+            rule.Comp.Unpowered.Clear();
+            return;
+        }
+        // Stories-PowerGridCheckCleanup-End
+
         foreach (var entity in rule.Comp.Unpowered)
         {
             if (Deleted(entity))
@@ -134,6 +142,15 @@ public sealed partial class PowerGridCheckRule : StationEventSystem<PowerGridChe
             rule.Comp.AnnounceCancelToken.Token);
         rule.Comp.Unpowered.Clear();
     }
+
+    // Stories-PowerGridCheckCleanup-Start
+    [SubscribeLocalEvent]
+    private void OnShutdown(Entity<PowerGridCheckRuleComponent> ent, ref ComponentShutdown args)
+    {
+        ent.Comp.AnnounceCancelToken?.Cancel();
+        ent.Comp.AnnounceCancelToken = null;
+    }
+    // Stories-PowerGridCheckCleanup-End
 
     protected override void ActiveTick(EntityUid uid, PowerGridCheckRuleComponent component, GameRuleComponent gameRule, float frameTime)
     {

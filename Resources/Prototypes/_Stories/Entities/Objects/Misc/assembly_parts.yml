@@ -5,7 +5,7 @@
   description: A basic capacitor used in the assembly of electronic devices.
   components:
   - type: Sprite
-    sprite: Objects/Misc/stock_parts.rsi
+    sprite: _Stories/Objects/Misc/assembly_parts.rsi
     state: capacitor
   - type: Item
     size: Tiny
@@ -20,7 +20,7 @@
   description: A container for storing compressed matter, used in the assembly of electronic devices.
   components:
   - type: Sprite
-    sprite: Objects/Misc/stock_parts.rsi
+    sprite: _Stories/Objects/Misc/assembly_parts.rsi
     state: matter_bin
   - type: Item
     size: Tiny
