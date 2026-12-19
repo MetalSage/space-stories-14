@@ -26,13 +26,13 @@ public sealed partial class SponsorLoadoutEffect : LoadoutEffect
 
         var entManager = collection.Resolve<IEntityManager>();
 
-        if (!entManager.TrySystem(out ISharedSponsorsManager? sponsorsManager))
+        if (!entManager.TrySystem(out SharedSponsorsSystem? sponsorsSystem))
         {
             reason = FormattedMessage.FromUnformatted(Loc.GetString("loadout-sponsor-api-error"));
             return false;
         }
 
-        if (!sponsorsManager!.TryGetInfo(session.UserId, out var info))
+        if (!sponsorsSystem.TryGetInfo(session.UserId, out var info))
         {
             reason = FormattedMessage.FromUnformatted(Loc.GetString("loadout-sponsor-only"));
             return false;
