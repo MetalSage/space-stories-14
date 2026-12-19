@@ -47,7 +47,7 @@ namespace Content.Server.Administration.Systems
         [Dependency] private IServerDbManager _dbManager = default!;
         [Dependency] private PlayerRateLimitManager _rateLimit = default!;
         // Stories-Start
-        [Dependency] private ISharedSponsorsManager _sponsors = default!;
+        [Dependency] private SharedSponsorsSystem _sponsors = default!;
         [Dependency] private IServerPreferencesManager _preferencesManager = default!;
         // Stories-End
 

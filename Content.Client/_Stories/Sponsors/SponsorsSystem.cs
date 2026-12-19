@@ -4,7 +4,7 @@ using Robust.Shared.Network;
 
 namespace Content.Client._Stories.Sponsors;
 
-public sealed partial class SponsorsSystem : EntitySystem, ISharedSponsorsManager
+public sealed partial class SponsorsSystem : SharedSponsorsSystem
 {
     [Dependency] private SponsorsManager _sponsorsManager = default!;
 
@@ -13,7 +13,7 @@ public sealed partial class SponsorsSystem : EntitySystem, ISharedSponsorsManage
         return _sponsorsManager.TryGetInfo(out sponsor);
     }
 
-    public bool TryGetInfo(NetUserId userId, [NotNullWhen(true)] out SponsorInfo? sponsor)
+    public override bool TryGetInfo(NetUserId userId, [NotNullWhen(true)] out SponsorInfo? sponsor)
     {
         return _sponsorsManager.TryGetInfo(userId, out sponsor);
     }
